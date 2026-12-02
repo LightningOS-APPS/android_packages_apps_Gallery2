@@ -1,11 +1,6 @@
-# Project files and paths.
-.classpath
-.project
-*.iml
-**/*.iml
-.settings/
-bin/
-libs/
-gen/
-.idea/
-project.properties
+build/
+app/build/
+app/build-manifest/
+.gradle/
+local.properties
+app/.cxx/
